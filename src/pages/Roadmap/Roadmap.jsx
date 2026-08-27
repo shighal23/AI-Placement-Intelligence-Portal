@@ -16,6 +16,16 @@ const Roadmap = () => {
       "Deployment",
     ],
 
+    "Machine Learning Engineer" : [
+      "Python",
+      "Statistics",
+      "Machine Learning",
+      "Scikit-Learn",
+      "TensorFlow / PyTorch",
+      "Model Depolyment",
+      "MLOps",
+    ],
+
     "Data Scientist": [
       "Python",
       "SQL",

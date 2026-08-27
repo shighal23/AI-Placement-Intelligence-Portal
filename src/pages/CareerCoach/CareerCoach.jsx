@@ -56,7 +56,7 @@ const CareerCoach = () => {
 
       setResult(data.data);
       localStorage.setItem(
-        "selectRole",
+        "selectedRole",
         formData.role
       );
 
