@@ -1,0 +1,42 @@
+.companies {
+  padding: 70px 8%;
+  background: #f8fafc;
+  text-align: center;
+}
+
+.companies-subtitle {
+  color: #4f46e5;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.companies h2 {
+  margin-top: 12px;
+  font-size: 32px;
+  color: #111827;
+}
+
+.company-list {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+}
+
+.company-card {
+  padding: 25px 15px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #374151;
+  transition: 0.3s;
+}
+
+.company-card:hover {
+  transform: translateY(-5px);
+  color: #4f46e5;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}

@@ -1,0 +1,147 @@
+.hero {
+  min-height: 620px;
+  padding: 80px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  background: #f8fafc;
+}
+
+.hero-content {
+  max-width: 620px;
+}
+
+.hero-tag {
+  color: #4f46e5;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 58px;
+  line-height: 1.1;
+  color: #111827;
+  margin: 0;
+}
+
+.hero h1 span {
+  color: #4f46e5;
+}
+
+.hero-description {
+  margin-top: 25px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #64748b;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+}
+
+.secondary-btn {
+  background: white;
+  color: #4f46e5;
+  border: 1px solid #4f46e5;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 45px;
+  margin-top: 45px;
+}
+
+.hero-stats div {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-stats strong {
+  font-size: 24px;
+  color: #111827;
+}
+
+.hero-stats small {
+  margin-top: 5px;
+  color: #64748b;
+}
+
+.hero-card {
+  width: 350px;
+  padding: 30px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.1);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  color: #64748b;
+}
+
+.score {
+  margin: 35px 0 15px;
+  font-size: 55px;
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+.progress {
+  height: 10px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress div {
+  width: 78%;
+  height: 100%;
+  background: #4f46e5;
+}
+
+.hero-card p {
+  color: #64748b;
+  margin: 15px 0 25px;
+}
+
+.mini-stats {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 20px;
+}
+
+.mini-stats div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mini-stats strong {
+  color: #111827;
+}
+
+.mini-stats span {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 5px;
+}
